@@ -2,8 +2,9 @@
 
 ## Datos del grupo
 
-- **Grupo:** completar con el número asignado.
-- **Integrantes:** completar con los nombres del equipo.
+- **Modalidad:** trabajo individual.
+- **Grupo:** completar con el número asignado, si aplica.
+- **Integrante:** Luis Mora.
 - **Caso:** HealthSync.
 - **Versión entregada:** código local preparado el 2026-12-01; asignar etiqueta o commit al publicar el repositorio.
 - **Fecha:** 2026-12-01.
