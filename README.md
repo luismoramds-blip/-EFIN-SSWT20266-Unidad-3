@@ -145,3 +145,5 @@ Puede usar el Python de Docker. En Linux, macOS o PowerShell, desde la raíz del
 ```bash
 docker run --rm -v "${PWD}:/p" -w /p python:3.13-slim python scripts/empaquetar.py --grupo grupo03
 ```
+
+# -EFIN-SSWT20266-Unidad-3
